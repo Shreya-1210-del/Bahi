@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Silverwire Co",
+  "gstin": "24SWIRE6789M1Z9",
+  "invoiceNo": "D-24-1062",
+  "date": "2026-06-16",
+  "taxable": 9092.48,
+  "cgst": 818.32,
+  "sgst": 818.32,
+  "igst": 0,
+  "total": 10729.12,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

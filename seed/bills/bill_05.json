@@ -1,0 +1,39 @@
+{
+ "kind": "handwritten",
+ "truth": {
+  "vendor": "Ramesh Stationers (sample)",
+  "gstin": null,
+  "invoiceNo": "",
+  "date": "2026-11-20",
+  "taxable": 3150,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 0,
+  "total": 3150,
+  "category": "Office",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": "Ramesh Stationers (sample)",
+  "gstin": null,
+  "invoiceNo": "",
+  "date": "2026-11-20",
+  "taxable": 3150,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 0,
+  "total": 3150,
+  "category": "Office",
+  "confidence": {
+   "vendor": 0.8,
+   "gstin": 1,
+   "date": 0.7,
+   "total": 0.75
+  }
+ }
+}

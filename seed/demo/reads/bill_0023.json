@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-sharma",
+  "businessName": "Sharma Hardware (demo)",
+  "read": {
+    "vendor": "Central Inks Ltd",
+    "gstin": "09CINKS7890E1ZP",
+    "invoiceNo": "D-27-1022",
+    "date": "2026-08-19",
+    "taxable": 23016.01,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 4142.88,
+    "total": 27362.16,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.8
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "total_mismatch"
+}

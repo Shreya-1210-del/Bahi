@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "Riverbend Cloth",
+  "gstin": "33RCLOT4567J1ZM",
+  "invoiceNo": "D-27-1014",
+  "date": "2026-08-27",
+  "taxable": 37104.83,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 6678.87,
+  "total": 43783.7,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

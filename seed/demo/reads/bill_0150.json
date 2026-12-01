@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "Central Inks Ltd",
+    "gstin": "09CINKS7890E1ZP",
+    "invoiceNo": "D-36-1149",
+    "date": "2026-08-02",
+    "taxable": 15816.77,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 2847.02,
+    "total": 18663.79,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

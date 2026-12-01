@@ -1,0 +1,39 @@
+{
+ "kind": "blurry",
+ "truth": {
+  "vendor": "Unreadable",
+  "gstin": null,
+  "invoiceNo": "",
+  "date": "",
+  "taxable": 0,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 0,
+  "total": 0,
+  "category": "",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": null,
+  "gstin": null,
+  "invoiceNo": "",
+  "date": null,
+  "taxable": null,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 0,
+  "total": null,
+  "category": "",
+  "confidence": {
+   "vendor": 0,
+   "gstin": 0,
+   "date": 0,
+   "total": 0
+  }
+ }
+}

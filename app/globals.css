@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { font-size: 16px; }
+body {
+  background: #F6F6F3;
+  color: #1F2937;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2F6F6B;
+  outline-offset: 2px;
+}
+
+/* Shared button look — primary and secondary */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1.25rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary {
+  background: #2F6F6B;
+  color: #ffffff;
+  border-color: #2F6F6B;
+}
+.btn-primary:hover { background: #265a57; border-color: #265a57; }
+
+.btn-secondary {
+  background: #ffffff;
+  color: #1F2937;
+  border-color: #E2E4E8;
+}
+.btn-secondary:hover { background: #F6F6F3; border-color: #cbd0d6; }
+
+.btn-amber {
+  background: #B7791F;
+  color: #ffffff;
+  border-color: #B7791F;
+}
+.btn-amber:hover { background: #9a6619; }
+
+.btn-block { width: 100%; }
+
+input[type="file"] {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem;
+  border: 1px solid #E2E4E8;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 0.95rem;
+}
+
+/* FAQ: hide native disclosure triangle; we show + / − */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }

@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "Hilltop Dyes",
+    "gstin": "06HDYES6789G1ZV",
+    "invoiceNo": "D-36-1135",
+    "date": "2026-09-14",
+    "taxable": 10026.91,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 1804.84,
+    "total": 11831.75,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

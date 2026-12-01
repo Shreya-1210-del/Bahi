@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "North Steel Depot",
+  "gstin": "27NSTLD1234A1Z1",
+  "invoiceNo": "D-36-1112",
+  "date": "2026-06-19",
+  "taxable": 43995.06,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 7919.11,
+  "total": 51914.17,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

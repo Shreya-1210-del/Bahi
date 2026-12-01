@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "Stonepath Lumber",
+  "gstin": "23SLUMB8901Q1Z8",
+  "invoiceNo": "D-36-1134",
+  "date": "2026-06-25",
+  "taxable": 27919.9,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 5025.58,
+  "total": 32945.48,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

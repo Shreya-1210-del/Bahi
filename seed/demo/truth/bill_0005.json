@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "Greenfield Bags",
+  "gstin": "36GBAGS0123N1Z2",
+  "invoiceNo": "D-27-1004",
+  "date": "2026-11-23",
+  "taxable": 3474.54,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 625.42,
+  "total": 4099.96,
+  "category": "Packaging",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

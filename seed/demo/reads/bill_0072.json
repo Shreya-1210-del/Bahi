@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "CENTRAL  INKS LTD",
+    "gstin": "09CINKS7890E1ZP",
+    "invoiceNo": "D-24-1071",
+    "date": "2026-06-10",
+    "taxable": 5526.47,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 994.76,
+    "total": 6521.23,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.82,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

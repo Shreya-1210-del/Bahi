@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Bluepeak Adhesives",
+  "gstin": "09BADHS4567P1Z9",
+  "invoiceNo": "D-24-1084",
+  "date": "2026-08-11",
+  "taxable": 20200.07,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 3636.01,
+  "total": 23836.08,
+  "category": "Supplies",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Silverwire Co",
+    "gstin": "24SWIRE6789M1Z9",
+    "invoiceNo": "D-24-1055",
+    "date": "2026-09-21",
+    "taxable": 7569.97,
+    "cgst": 681.3,
+    "sgst": 681.3,
+    "igst": 0,
+    "total": 8932.57,
+    "category": "Raw material",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

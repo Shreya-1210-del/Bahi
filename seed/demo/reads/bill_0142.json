@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "Coastal Boards",
+    "gstin": "32CBOAR2345F1ZI",
+    "invoiceNo": "D-36-1141",
+    "date": "2026-09-14",
+    "taxable": 39883.25,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 7178.99,
+    "total": 47062.24,
+    "category": "Packaging",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

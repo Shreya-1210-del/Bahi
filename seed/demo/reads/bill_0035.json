@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-sharma",
+  "businessName": "Sharma Hardware (demo)",
+  "read": {
+    "vendor": "Oakleaf Prints",
+    "gstin": "27OPRNT2345L1ZV",
+    "invoiceNo": "D-27-1034",
+    "date": "2026-10-22",
+    "taxable": 39476.62,
+    "cgst": 3552.9,
+    "sgst": 3552.9,
+    "igst": 0,
+    "total": 46582.42,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

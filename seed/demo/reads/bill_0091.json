@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Metro Fasteners",
+    "gstin": "29MFAST8901K1ZH",
+    "invoiceNo": "D-24-1090",
+    "date": "2026-06-27",
+    "taxable": 27011.85,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 4862.13,
+    "total": 31873.98,
+    "category": "Hardware",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

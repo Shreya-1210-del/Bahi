@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-sharma",
+  "businessName": "Sharma Hardware (demo)",
+  "read": {
+    "vendor": "Coastal Boards",
+    "gstin": "32CBOAR2345F1ZI",
+    "invoiceNo": "D-27-1045",
+    "date": "2026-07-08",
+    "taxable": 47577.78,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 8564,
+    "total": 56141.78,
+    "category": "Packaging",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "Plainfield Tools",
+    "gstin": "07PTOOL0123H1ZI",
+    "invoiceNo": "D-36-1123",
+    "date": "2026-08-19",
+    "taxable": 28974.3,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 5215.37,
+    "total": 34189.67,
+    "category": "Hardware",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

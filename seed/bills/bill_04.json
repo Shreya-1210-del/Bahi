@@ -1,0 +1,39 @@
+{
+ "kind": "printed",
+ "truth": {
+  "vendor": "Demo Textiles",
+  "gstin": "33UVWXY9876B1ZL",
+  "invoiceNo": "DT-9",
+  "date": "2026-09-05",
+  "taxable": 25000,
+  "cgst": 625,
+  "sgst": 625,
+  "igst": 0,
+  "total": 26250,
+  "category": "Stock",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": "Demo Textiles",
+  "gstin": "33UVWXY9876B1ZL",
+  "invoiceNo": "DT-9",
+  "date": "2026-09-05",
+  "taxable": 25000,
+  "cgst": 625,
+  "sgst": 625,
+  "igst": 0,
+  "total": 26250,
+  "category": "Stock",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ }
+}

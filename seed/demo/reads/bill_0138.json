@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "West Paper Mills",
+    "gstin": "24WPMLL5678B1ZD",
+    "invoiceNo": "D-36-1137",
+    "date": "2024-06-15",
+    "taxable": 37327.64,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 6718.98,
+    "total": 44046.62,
+    "category": "Packaging",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.75,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "wrong_year"
+}

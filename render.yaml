@@ -1,0 +1,33 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# Connect this repo in the Render dashboard, or: New > Blueprint > select repo
+services:
+  - type: web
+    name: bahi
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BAHI_READER
+        value: fixture
+      - key: BAHI_DEMO
+        value: "1"
+      - key: BAHI_DEV_OTP
+        value: "123456"
+      - key: BAHI_STORAGE_DIR
+        value: /app/.storage
+      - key: BAHI_PACK_LINK_DAYS
+        value: "90"
+      - key: BAHI_TALLY
+        value: "0"
+      # Generate once in the dashboard (or leave blank and set after first deploy)
+      - key: BAHI_FILE_KEY
+        generateValue: true
+      - key: BAHI_URL_SECRET
+        generateValue: true
+      # Optional public contact / WhatsApp when you have them
+      - key: NEXT_PUBLIC_CONTACT_EMAIL
+        sync: false
+      - key: NEXT_PUBLIC_WHATSAPP_NUMBER
+        sync: false

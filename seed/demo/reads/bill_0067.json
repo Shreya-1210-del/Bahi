@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Oakleaf Prints",
+    "gstin": "27OPRNT2345L1ZV",
+    "invoiceNo": "D-24-1066",
+    "date": "2026-06-10",
+    "taxable": 49161.82,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 8849.13,
+    "total": 58010.95,
+    "category": "Supplies",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

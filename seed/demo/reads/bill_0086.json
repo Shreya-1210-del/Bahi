@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Riverbend Cloth",
+    "gstin": "33RCLOT4567J1ZM",
+    "invoiceNo": "D-24-1085",
+    "date": "2026-10-16",
+    "taxable": 860.33,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 154.86,
+    "total": 1015.19,
+    "category": "Raw material",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

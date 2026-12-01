@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "West Paper Mills",
+  "gstin": "24WPMLL5678B1ZD",
+  "invoiceNo": "D-27-1000",
+  "date": "2026-07-20",
+  "taxable": 43088.05,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 7755.85,
+  "total": 50843.9,
+  "category": "Packaging",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "duplicate"
+}

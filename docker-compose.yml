@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env
+    environment:
+      BAHI_STORAGE_DIR: /data/files
+      BAHI_FILE_KEY: ${BAHI_FILE_KEY:?set BAHI_FILE_KEY}
+      BAHI_URL_SECRET: ${BAHI_URL_SECRET:?set BAHI_URL_SECRET}
+    volumes: ["files:/data/files"]
+  db:  # Postgres is provisioned with the migrations but the app does not use it yet (data is in memory).
+    image: postgres:16
+    environment: { POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}, POSTGRES_DB: bahi }
+    volumes: ["./migrations:/docker-entrypoint-initdb.d:ro", "pg:/var/lib/postgresql/data"]
+volumes: { files: {}, pg: {} }

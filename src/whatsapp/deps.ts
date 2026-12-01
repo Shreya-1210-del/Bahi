@@ -1,0 +1,2 @@
+import { CloudApiClient } from "../adapters/whatsapp.ts"; import { HttpStt } from "../adapters/stt.ts"; import { ModelReader } from "../adapters/vision.ts"; import { FixtureReader } from "../core/extract.ts"; import type { Deps } from "./handler.ts";
+export const realDeps = (): Deps => ({ wa: new CloudApiClient(), stt: new HttpStt(), reader: process.env.BAHI_READER === "fixture" ? new FixtureReader() : new ModelReader() });

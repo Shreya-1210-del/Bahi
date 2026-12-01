@@ -1,0 +1,1362 @@
+{
+  "generatedAt": "2026-12-01T21:03:25.055Z",
+  "label": "Demo data · synthetic · not real customer data",
+  "businesses": [
+    {
+      "id": "demo-sharma",
+      "name": "Sharma Hardware (demo)",
+      "state": "27",
+      "buyerState": "27"
+    },
+    {
+      "id": "demo-mehta",
+      "name": "Mehta Packaging Co (demo)",
+      "state": "24",
+      "buyerState": "24"
+    },
+    {
+      "id": "demo-rao",
+      "name": "Rao Textile Agency (demo)",
+      "state": "36",
+      "buyerState": "36"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "North Steel Depot",
+      "gstin": "27NSTLD1234A1Z1",
+      "state": "27"
+    },
+    {
+      "name": "West Paper Mills",
+      "gstin": "24WPMLL5678B1ZD",
+      "state": "24"
+    },
+    {
+      "name": "South Yarn House",
+      "gstin": "36SYHSE9012C1Z6",
+      "state": "36"
+    },
+    {
+      "name": "Eastern Bolts",
+      "gstin": "19EBOLT3456D1ZD",
+      "state": "19"
+    },
+    {
+      "name": "Central Inks Ltd",
+      "gstin": "09CINKS7890E1ZP",
+      "state": "09"
+    },
+    {
+      "name": "Coastal Boards",
+      "gstin": "32CBOAR2345F1ZI",
+      "state": "32"
+    },
+    {
+      "name": "Hilltop Dyes",
+      "gstin": "06HDYES6789G1ZV",
+      "state": "06"
+    },
+    {
+      "name": "Plainfield Tools",
+      "gstin": "07PTOOL0123H1ZI",
+      "state": "07"
+    },
+    {
+      "name": "Riverbend Cloth",
+      "gstin": "33RCLOT4567J1ZM",
+      "state": "33"
+    },
+    {
+      "name": "Metro Fasteners",
+      "gstin": "29MFAST8901K1ZH",
+      "state": "29"
+    },
+    {
+      "name": "Oakleaf Prints",
+      "gstin": "27OPRNT2345L1ZV",
+      "state": "27"
+    },
+    {
+      "name": "Silverwire Co",
+      "gstin": "24SWIRE6789M1Z9",
+      "state": "24"
+    },
+    {
+      "name": "Greenfield Bags",
+      "gstin": "36GBAGS0123N1Z2",
+      "state": "36"
+    },
+    {
+      "name": "Bluepeak Adhesives",
+      "gstin": "09BADHS4567P1Z9",
+      "state": "09"
+    },
+    {
+      "name": "Stonepath Lumber",
+      "gstin": "23SLUMB8901Q1Z8",
+      "state": "23"
+    }
+  ],
+  "billCount": 157,
+  "faultCount": 16,
+  "faultRate": 0.10191082802547771,
+  "bills": [
+    {
+      "id": "bill_0001",
+      "businessId": "demo-sharma",
+      "vendor": "West Paper Mills",
+      "date": "2026-08-07",
+      "fault": "none",
+      "total": 2073.89
+    },
+    {
+      "id": "bill_0002",
+      "businessId": "demo-sharma",
+      "vendor": "West Paper Mills",
+      "date": "2026-06-27",
+      "fault": "none",
+      "total": 29481.31
+    },
+    {
+      "id": "bill_0003",
+      "businessId": "demo-sharma",
+      "vendor": "Greenfield Bags",
+      "date": "2026-08-03",
+      "fault": "none",
+      "total": 55524.11
+    },
+    {
+      "id": "bill_0004",
+      "businessId": "demo-sharma",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-08-05",
+      "fault": "none",
+      "total": 15563.46
+    },
+    {
+      "id": "bill_0005",
+      "businessId": "demo-sharma",
+      "vendor": "Greenfield Bags",
+      "date": "2026-11-23",
+      "fault": "none",
+      "total": 4099.96
+    },
+    {
+      "id": "bill_0006",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-07-23",
+      "fault": "none",
+      "total": 22605.44
+    },
+    {
+      "id": "bill_0007",
+      "businessId": "demo-sharma",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-07-20",
+      "fault": "none",
+      "total": 26594.71
+    },
+    {
+      "id": "bill_0008",
+      "businessId": "demo-sharma",
+      "vendor": "South Yarn House",
+      "date": "2026-09-04",
+      "fault": "none",
+      "total": 34918.91
+    },
+    {
+      "id": "bill_0009",
+      "businessId": "demo-sharma",
+      "vendor": "Coastal Boards",
+      "date": "2026-10-08",
+      "fault": "total_mismatch",
+      "total": 19900.05
+    },
+    {
+      "id": "bill_0010",
+      "businessId": "demo-sharma",
+      "vendor": "South Yarn House",
+      "date": "2026-06-16",
+      "fault": "none",
+      "total": 18764.41
+    },
+    {
+      "id": "bill_0011",
+      "businessId": "demo-sharma",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-11-25",
+      "fault": "none",
+      "total": 25623.53
+    },
+    {
+      "id": "bill_0012",
+      "businessId": "demo-sharma",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-11-14",
+      "fault": "none",
+      "total": 14670.89
+    },
+    {
+      "id": "bill_0013",
+      "businessId": "demo-sharma",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-09-06",
+      "fault": "none",
+      "total": 40733.45
+    },
+    {
+      "id": "bill_0014",
+      "businessId": "demo-sharma",
+      "vendor": "Greenfield Bags",
+      "date": "2026-07-23",
+      "fault": "none",
+      "total": 9445.55
+    },
+    {
+      "id": "bill_0015",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-08-27",
+      "fault": "none",
+      "total": 43783.7
+    },
+    {
+      "id": "bill_0016",
+      "businessId": "demo-sharma",
+      "vendor": "North Steel Depot",
+      "date": "2026-11-23",
+      "fault": "none",
+      "total": 46828.78
+    },
+    {
+      "id": "bill_0017",
+      "businessId": "demo-sharma",
+      "vendor": "Coastal Boards",
+      "date": "2026-10-14",
+      "fault": "none",
+      "total": 53424.08
+    },
+    {
+      "id": "bill_0018",
+      "businessId": "demo-sharma",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-08-08",
+      "fault": "none",
+      "total": 1308.68
+    },
+    {
+      "id": "bill_0019",
+      "businessId": "demo-sharma",
+      "vendor": "Coastal Boards",
+      "date": "2026-09-07",
+      "fault": "none",
+      "total": 41106.2
+    },
+    {
+      "id": "bill_0020",
+      "businessId": "demo-sharma",
+      "vendor": "Metro Fasteners",
+      "date": "2026-10-11",
+      "fault": "none",
+      "total": 54709.12
+    },
+    {
+      "id": "bill_0021",
+      "businessId": "demo-sharma",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-06-16",
+      "fault": "none",
+      "total": 2056.23
+    },
+    {
+      "id": "bill_0022",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-08-26",
+      "fault": "none",
+      "total": 41504.49
+    },
+    {
+      "id": "bill_0023",
+      "businessId": "demo-sharma",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-08-19",
+      "fault": "total_mismatch",
+      "total": 27158.89
+    },
+    {
+      "id": "bill_0024",
+      "businessId": "demo-sharma",
+      "vendor": "North Steel Depot",
+      "date": "2026-08-09",
+      "fault": "none",
+      "total": 39211
+    },
+    {
+      "id": "bill_0025",
+      "businessId": "demo-sharma",
+      "vendor": "Eastern Bolts",
+      "date": "2026-07-14",
+      "fault": "total_mismatch",
+      "total": 42881.01
+    },
+    {
+      "id": "bill_0026",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-06-27",
+      "fault": "none",
+      "total": 45970.18
+    },
+    {
+      "id": "bill_0027",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-08-07",
+      "fault": "none",
+      "total": 1981.61
+    },
+    {
+      "id": "bill_0028",
+      "businessId": "demo-sharma",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-09-16",
+      "fault": "none",
+      "total": 2360.94
+    },
+    {
+      "id": "bill_0029",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-11-04",
+      "fault": "none",
+      "total": 15415.21
+    },
+    {
+      "id": "bill_0030",
+      "businessId": "demo-sharma",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-09-27",
+      "fault": "none",
+      "total": 35202.11
+    },
+    {
+      "id": "bill_0031",
+      "businessId": "demo-sharma",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-10-25",
+      "fault": "none",
+      "total": 32686.5
+    },
+    {
+      "id": "bill_0032",
+      "businessId": "demo-sharma",
+      "vendor": "Silverwire Co",
+      "date": "2026-08-08",
+      "fault": "none",
+      "total": 14085.66
+    },
+    {
+      "id": "bill_0033",
+      "businessId": "demo-sharma",
+      "vendor": "Coastal Boards",
+      "date": "2026-09-22",
+      "fault": "none",
+      "total": 48424.53
+    },
+    {
+      "id": "bill_0034",
+      "businessId": "demo-sharma",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-09-10",
+      "fault": "none",
+      "total": 30839.77
+    },
+    {
+      "id": "bill_0035",
+      "businessId": "demo-sharma",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-10-22",
+      "fault": "none",
+      "total": 46582.42
+    },
+    {
+      "id": "bill_0036",
+      "businessId": "demo-sharma",
+      "vendor": "South Yarn House",
+      "date": "2026-08-14",
+      "fault": "none",
+      "total": 1080.97
+    },
+    {
+      "id": "bill_0037",
+      "businessId": "demo-sharma",
+      "vendor": "North Steel Depot",
+      "date": "2026-07-07",
+      "fault": "none",
+      "total": 56898.42
+    },
+    {
+      "id": "bill_0038",
+      "businessId": "demo-sharma",
+      "vendor": "Metro Fasteners",
+      "date": "2026-11-14",
+      "fault": "none",
+      "total": 54298.18
+    },
+    {
+      "id": "bill_0039",
+      "businessId": "demo-sharma",
+      "vendor": "South Yarn House",
+      "date": "2026-07-27",
+      "fault": "none",
+      "total": 7462.92
+    },
+    {
+      "id": "bill_0040",
+      "businessId": "demo-sharma",
+      "vendor": "Silverwire Co",
+      "date": "2026-06-24",
+      "fault": "none",
+      "total": 5874.5
+    },
+    {
+      "id": "bill_0041",
+      "businessId": "demo-sharma",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-08-16",
+      "fault": "none",
+      "total": 44644.58
+    },
+    {
+      "id": "bill_0042",
+      "businessId": "demo-sharma",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-07-07",
+      "fault": "none",
+      "total": 35028.88
+    },
+    {
+      "id": "bill_0043",
+      "businessId": "demo-sharma",
+      "vendor": "South Yarn House",
+      "date": "2026-09-04",
+      "fault": "none",
+      "total": 40205.22
+    },
+    {
+      "id": "bill_0044",
+      "businessId": "demo-sharma",
+      "vendor": "Eastern Bolts",
+      "date": "2026-11-23",
+      "fault": "none",
+      "total": 23693.96
+    },
+    {
+      "id": "bill_0045",
+      "businessId": "demo-sharma",
+      "vendor": "West Paper Mills",
+      "date": "2026-11-23",
+      "fault": "none",
+      "total": 26527.31
+    },
+    {
+      "id": "bill_0046",
+      "businessId": "demo-sharma",
+      "vendor": "Coastal Boards",
+      "date": "2026-07-08",
+      "fault": "none",
+      "total": 56141.78
+    },
+    {
+      "id": "bill_0047",
+      "businessId": "demo-sharma",
+      "vendor": "North Steel Depot",
+      "date": "2026-06-05",
+      "fault": "none",
+      "total": 19593.12
+    },
+    {
+      "id": "bill_0048",
+      "businessId": "demo-sharma",
+      "vendor": "Greenfield Bags",
+      "date": "2026-09-02",
+      "fault": "none",
+      "total": 25843.66
+    },
+    {
+      "id": "bill_0049",
+      "businessId": "demo-sharma",
+      "vendor": "North Steel Depot",
+      "date": "2026-07-03",
+      "fault": "none",
+      "total": 16609.73
+    },
+    {
+      "id": "bill_0050",
+      "businessId": "demo-sharma",
+      "vendor": "Greenfield Bags",
+      "date": "2026-07-02",
+      "fault": "none",
+      "total": 10986.19
+    },
+    {
+      "id": "bill_0051",
+      "businessId": "demo-mehta",
+      "vendor": "South Yarn House",
+      "date": "2026-09-27",
+      "fault": "none",
+      "total": 26186.84
+    },
+    {
+      "id": "bill_0052",
+      "businessId": "demo-mehta",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-10-02",
+      "fault": "none",
+      "total": 38813.56
+    },
+    {
+      "id": "bill_0053",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-09-24",
+      "fault": "none",
+      "total": 16281.92
+    },
+    {
+      "id": "bill_0054",
+      "businessId": "demo-mehta",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-08-18",
+      "fault": "none",
+      "total": 20580.69
+    },
+    {
+      "id": "bill_0055",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-08-03",
+      "fault": "mixed_tax",
+      "total": 50954.74
+    },
+    {
+      "id": "bill_0056",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-09-21",
+      "fault": "none",
+      "total": 8932.57
+    },
+    {
+      "id": "bill_0057",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-10-06",
+      "fault": "bad_gstin",
+      "total": 44715.57
+    },
+    {
+      "id": "bill_0058",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-09-23",
+      "fault": "none",
+      "total": 32046.17
+    },
+    {
+      "id": "bill_0059",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-08-05",
+      "fault": "none",
+      "total": 12416.96
+    },
+    {
+      "id": "bill_0060",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-06-12",
+      "fault": "none",
+      "total": 58133.61
+    },
+    {
+      "id": "bill_0061",
+      "businessId": "demo-mehta",
+      "vendor": "Greenfield Bags",
+      "date": "2026-10-11",
+      "fault": "none",
+      "total": 34517.31
+    },
+    {
+      "id": "bill_0062",
+      "businessId": "demo-mehta",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-10-27",
+      "fault": "none",
+      "total": 7846.43
+    },
+    {
+      "id": "bill_0063",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-06-16",
+      "fault": "none",
+      "total": 10729.12
+    },
+    {
+      "id": "bill_0064",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-09-24",
+      "fault": "none",
+      "total": 40048.39
+    },
+    {
+      "id": "bill_0065",
+      "businessId": "demo-mehta",
+      "vendor": "Metro Fasteners",
+      "date": "2026-11-05",
+      "fault": "mixed_tax",
+      "total": 12030.29
+    },
+    {
+      "id": "bill_0066",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-08-20",
+      "fault": "none",
+      "total": 3412.29
+    },
+    {
+      "id": "bill_0067",
+      "businessId": "demo-mehta",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-06-10",
+      "fault": "none",
+      "total": 58010.95
+    },
+    {
+      "id": "bill_0068",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-10-26",
+      "fault": "none",
+      "total": 19001.01
+    },
+    {
+      "id": "bill_0069",
+      "businessId": "demo-mehta",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-07-09",
+      "fault": "none",
+      "total": 22022.15
+    },
+    {
+      "id": "bill_0070",
+      "businessId": "demo-mehta",
+      "vendor": "North Steel Depot",
+      "date": "2026-06-15",
+      "fault": "none",
+      "total": 52846.94
+    },
+    {
+      "id": "bill_0071",
+      "businessId": "demo-mehta",
+      "vendor": "Greenfield Bags",
+      "date": "2026-11-12",
+      "fault": "none",
+      "total": 11606.36
+    },
+    {
+      "id": "bill_0072",
+      "businessId": "demo-mehta",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-06-10",
+      "fault": "none",
+      "total": 6521.23
+    },
+    {
+      "id": "bill_0073",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-11-24",
+      "fault": "none",
+      "total": 37979.89
+    },
+    {
+      "id": "bill_0074",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-11-09",
+      "fault": "none",
+      "total": 25601.98
+    },
+    {
+      "id": "bill_0075",
+      "businessId": "demo-mehta",
+      "vendor": "West Paper Mills",
+      "date": "2026-08-16",
+      "fault": "none",
+      "total": 4171.74
+    },
+    {
+      "id": "bill_0076",
+      "businessId": "demo-mehta",
+      "vendor": "North Steel Depot",
+      "date": "2026-06-20",
+      "fault": "none",
+      "total": 45382.61
+    },
+    {
+      "id": "bill_0077",
+      "businessId": "demo-mehta",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-11-16",
+      "fault": "none",
+      "total": 40364.81
+    },
+    {
+      "id": "bill_0078",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-08-16",
+      "fault": "none",
+      "total": 53740.63
+    },
+    {
+      "id": "bill_0079",
+      "businessId": "demo-mehta",
+      "vendor": "West Paper Mills",
+      "date": "2026-09-24",
+      "fault": "none",
+      "total": 36363.4
+    },
+    {
+      "id": "bill_0080",
+      "businessId": "demo-mehta",
+      "vendor": "Coastal Boards",
+      "date": "2026-07-22",
+      "fault": "none",
+      "total": 43957.58
+    },
+    {
+      "id": "bill_0081",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-07-11",
+      "fault": "none",
+      "total": 10926.29
+    },
+    {
+      "id": "bill_0082",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-09-11",
+      "fault": "none",
+      "total": 32417.29
+    },
+    {
+      "id": "bill_0083",
+      "businessId": "demo-mehta",
+      "vendor": "Coastal Boards",
+      "date": "2026-08-08",
+      "fault": "none",
+      "total": 23339.24
+    },
+    {
+      "id": "bill_0084",
+      "businessId": "demo-mehta",
+      "vendor": "South Yarn House",
+      "date": "2026-10-18",
+      "fault": "none",
+      "total": 10183.75
+    },
+    {
+      "id": "bill_0085",
+      "businessId": "demo-mehta",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-08-11",
+      "fault": "none",
+      "total": 23836.08
+    },
+    {
+      "id": "bill_0086",
+      "businessId": "demo-mehta",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-10-16",
+      "fault": "none",
+      "total": 1015.19
+    },
+    {
+      "id": "bill_0087",
+      "businessId": "demo-mehta",
+      "vendor": "West Paper Mills",
+      "date": "2026-07-04",
+      "fault": "none",
+      "total": 53932.47
+    },
+    {
+      "id": "bill_0088",
+      "businessId": "demo-mehta",
+      "vendor": "Greenfield Bags",
+      "date": "2026-10-25",
+      "fault": "none",
+      "total": 8085.97
+    },
+    {
+      "id": "bill_0089",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-09-04",
+      "fault": "none",
+      "total": 7971.32
+    },
+    {
+      "id": "bill_0090",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-06-27",
+      "fault": "none",
+      "total": 50882.87
+    },
+    {
+      "id": "bill_0091",
+      "businessId": "demo-mehta",
+      "vendor": "Metro Fasteners",
+      "date": "2026-06-27",
+      "fault": "none",
+      "total": 31873.98
+    },
+    {
+      "id": "bill_0092",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-10-23",
+      "fault": "mixed_tax",
+      "total": 43691.01
+    },
+    {
+      "id": "bill_0093",
+      "businessId": "demo-mehta",
+      "vendor": "Metro Fasteners",
+      "date": "2026-06-14",
+      "fault": "none",
+      "total": 26981.14
+    },
+    {
+      "id": "bill_0094",
+      "businessId": "demo-mehta",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-10-25",
+      "fault": "none",
+      "total": 19589.71
+    },
+    {
+      "id": "bill_0095",
+      "businessId": "demo-mehta",
+      "vendor": "Silverwire Co",
+      "date": "2026-07-14",
+      "fault": "none",
+      "total": 21553.86
+    },
+    {
+      "id": "bill_0096",
+      "businessId": "demo-mehta",
+      "vendor": "Eastern Bolts",
+      "date": "2026-10-27",
+      "fault": "none",
+      "total": 15922.73
+    },
+    {
+      "id": "bill_0097",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-08-23",
+      "fault": "none",
+      "total": 19888.98
+    },
+    {
+      "id": "bill_0098",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-08-14",
+      "fault": "none",
+      "total": 28821.38
+    },
+    {
+      "id": "bill_0099",
+      "businessId": "demo-mehta",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-09-20",
+      "fault": "none",
+      "total": 42969.96
+    },
+    {
+      "id": "bill_0100",
+      "businessId": "demo-mehta",
+      "vendor": "Coastal Boards",
+      "date": "2026-08-12",
+      "fault": "none",
+      "total": 54081.94
+    },
+    {
+      "id": "bill_0101",
+      "businessId": "demo-mehta",
+      "vendor": "Plainfield Tools",
+      "date": "2026-11-05",
+      "fault": "none",
+      "total": 15128.53
+    },
+    {
+      "id": "bill_0102",
+      "businessId": "demo-mehta",
+      "vendor": "South Yarn House",
+      "date": "2026-10-02",
+      "fault": "none",
+      "total": 19672.5
+    },
+    {
+      "id": "bill_0103",
+      "businessId": "demo-mehta",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-08-09",
+      "fault": "none",
+      "total": 54228.17
+    },
+    {
+      "id": "bill_0104",
+      "businessId": "demo-rao",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-06-19",
+      "fault": "none",
+      "total": 37421.26
+    },
+    {
+      "id": "bill_0105",
+      "businessId": "demo-rao",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-10-14",
+      "fault": "none",
+      "total": 30065.7
+    },
+    {
+      "id": "bill_0106",
+      "businessId": "demo-rao",
+      "vendor": "Coastal Boards",
+      "date": "2026-07-09",
+      "fault": "none",
+      "total": 55271.75
+    },
+    {
+      "id": "bill_0107",
+      "businessId": "demo-rao",
+      "vendor": "Metro Fasteners",
+      "date": "2026-08-09",
+      "fault": "none",
+      "total": 32969.78
+    },
+    {
+      "id": "bill_0108",
+      "businessId": "demo-rao",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-06-19",
+      "fault": "none",
+      "total": 33491.04
+    },
+    {
+      "id": "bill_0109",
+      "businessId": "demo-rao",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-07-26",
+      "fault": "none",
+      "total": 30097.65
+    },
+    {
+      "id": "bill_0110",
+      "businessId": "demo-rao",
+      "vendor": "South Yarn House",
+      "date": "2026-07-02",
+      "fault": "none",
+      "total": 17006.71
+    },
+    {
+      "id": "bill_0111",
+      "businessId": "demo-rao",
+      "vendor": "Plainfield Tools",
+      "date": "2026-07-11",
+      "fault": "bad_gstin",
+      "total": 4923.23
+    },
+    {
+      "id": "bill_0112",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-08-27",
+      "fault": "none",
+      "total": 10053.28
+    },
+    {
+      "id": "bill_0113",
+      "businessId": "demo-rao",
+      "vendor": "North Steel Depot",
+      "date": "2026-06-19",
+      "fault": "none",
+      "total": 51914.17
+    },
+    {
+      "id": "bill_0114",
+      "businessId": "demo-rao",
+      "vendor": "Metro Fasteners",
+      "date": "2026-08-13",
+      "fault": "none",
+      "total": 20056.81
+    },
+    {
+      "id": "bill_0115",
+      "businessId": "demo-rao",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-10-25",
+      "fault": "none",
+      "total": 42961.64
+    },
+    {
+      "id": "bill_0116",
+      "businessId": "demo-rao",
+      "vendor": "Greenfield Bags",
+      "date": "2026-10-17",
+      "fault": "mixed_tax",
+      "total": 1732.48
+    },
+    {
+      "id": "bill_0117",
+      "businessId": "demo-rao",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-07-12",
+      "fault": "none",
+      "total": 6830.67
+    },
+    {
+      "id": "bill_0118",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-09-04",
+      "fault": "none",
+      "total": 52941.48
+    },
+    {
+      "id": "bill_0119",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-07-23",
+      "fault": "none",
+      "total": 44864.95
+    },
+    {
+      "id": "bill_0120",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-07-06",
+      "fault": "none",
+      "total": 23922.8
+    },
+    {
+      "id": "bill_0121",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-06-26",
+      "fault": "none",
+      "total": 23779.34
+    },
+    {
+      "id": "bill_0122",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-06-27",
+      "fault": "none",
+      "total": 46395.68
+    },
+    {
+      "id": "bill_0123",
+      "businessId": "demo-rao",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-10-11",
+      "fault": "none",
+      "total": 38546.02
+    },
+    {
+      "id": "bill_0124",
+      "businessId": "demo-rao",
+      "vendor": "Plainfield Tools",
+      "date": "2026-08-19",
+      "fault": "none",
+      "total": 34189.67
+    },
+    {
+      "id": "bill_0125",
+      "businessId": "demo-rao",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-06-19",
+      "fault": "none",
+      "total": 46912.86
+    },
+    {
+      "id": "bill_0126",
+      "businessId": "demo-rao",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-09-27",
+      "fault": "none",
+      "total": 7038.78
+    },
+    {
+      "id": "bill_0127",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-09-04",
+      "fault": "none",
+      "total": 5310.7
+    },
+    {
+      "id": "bill_0128",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-09-17",
+      "fault": "duplicate",
+      "total": 17561.44
+    },
+    {
+      "id": "bill_0129",
+      "businessId": "demo-rao",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-11-08",
+      "fault": "none",
+      "total": 4938.04
+    },
+    {
+      "id": "bill_0130",
+      "businessId": "demo-rao",
+      "vendor": "South Yarn House",
+      "date": "2026-06-14",
+      "fault": "none",
+      "total": 6490.94
+    },
+    {
+      "id": "bill_0131",
+      "businessId": "demo-rao",
+      "vendor": "Silverwire Co",
+      "date": "2026-10-02",
+      "fault": "none",
+      "total": 36440.77
+    },
+    {
+      "id": "bill_0132",
+      "businessId": "demo-rao",
+      "vendor": "West Paper Mills",
+      "date": "2026-11-21",
+      "fault": "none",
+      "total": 43491.97
+    },
+    {
+      "id": "bill_0133",
+      "businessId": "demo-rao",
+      "vendor": "South Yarn House",
+      "date": "2026-09-06",
+      "fault": "none",
+      "total": 33154.07
+    },
+    {
+      "id": "bill_0134",
+      "businessId": "demo-rao",
+      "vendor": "Plainfield Tools",
+      "date": "2026-07-03",
+      "fault": "none",
+      "total": 46812.51
+    },
+    {
+      "id": "bill_0135",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-06-25",
+      "fault": "none",
+      "total": 32945.48
+    },
+    {
+      "id": "bill_0136",
+      "businessId": "demo-rao",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-09-14",
+      "fault": "none",
+      "total": 11831.75
+    },
+    {
+      "id": "bill_0137",
+      "businessId": "demo-rao",
+      "vendor": "Eastern Bolts",
+      "date": "2026-10-20",
+      "fault": "none",
+      "total": 32165.25
+    },
+    {
+      "id": "bill_0138",
+      "businessId": "demo-rao",
+      "vendor": "West Paper Mills",
+      "date": "2026-06-20",
+      "fault": "wrong_year",
+      "total": 44046.62
+    },
+    {
+      "id": "bill_0139",
+      "businessId": "demo-rao",
+      "vendor": "Plainfield Tools",
+      "date": "2026-08-18",
+      "fault": "none",
+      "total": 56134.64
+    },
+    {
+      "id": "bill_0140",
+      "businessId": "demo-rao",
+      "vendor": "North Steel Depot",
+      "date": "2026-11-11",
+      "fault": "none",
+      "total": 29677.53
+    },
+    {
+      "id": "bill_0141",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-06-25",
+      "fault": "wrong_year",
+      "total": 51373.58
+    },
+    {
+      "id": "bill_0142",
+      "businessId": "demo-rao",
+      "vendor": "Coastal Boards",
+      "date": "2026-09-14",
+      "fault": "none",
+      "total": 47062.24
+    },
+    {
+      "id": "bill_0143",
+      "businessId": "demo-rao",
+      "vendor": "Metro Fasteners",
+      "date": "2026-11-02",
+      "fault": "none",
+      "total": 32269.54
+    },
+    {
+      "id": "bill_0144",
+      "businessId": "demo-rao",
+      "vendor": "Coastal Boards",
+      "date": "2026-08-13",
+      "fault": "none",
+      "total": 41381.48
+    },
+    {
+      "id": "bill_0145",
+      "businessId": "demo-rao",
+      "vendor": "West Paper Mills",
+      "date": "2026-07-20",
+      "fault": "duplicate",
+      "total": 50843.9
+    },
+    {
+      "id": "bill_0146",
+      "businessId": "demo-rao",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-10-17",
+      "fault": "none",
+      "total": 24283.24
+    },
+    {
+      "id": "bill_0147",
+      "businessId": "demo-rao",
+      "vendor": "Hilltop Dyes",
+      "date": "2026-10-11",
+      "fault": "none",
+      "total": 27218.21
+    },
+    {
+      "id": "bill_0148",
+      "businessId": "demo-rao",
+      "vendor": "Bluepeak Adhesives",
+      "date": "2026-08-12",
+      "fault": "none",
+      "total": 1059.98
+    },
+    {
+      "id": "bill_0149",
+      "businessId": "demo-rao",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-10-17",
+      "fault": "none",
+      "total": 24805.55
+    },
+    {
+      "id": "bill_0150",
+      "businessId": "demo-rao",
+      "vendor": "Central Inks Ltd",
+      "date": "2026-08-02",
+      "fault": "none",
+      "total": 18663.79
+    },
+    {
+      "id": "bill_0151",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-11-19",
+      "fault": "none",
+      "total": 16378.69
+    },
+    {
+      "id": "bill_0152",
+      "businessId": "demo-rao",
+      "vendor": "Riverbend Cloth",
+      "date": "2026-06-24",
+      "fault": "wrong_year",
+      "total": 24475.08
+    },
+    {
+      "id": "bill_0153",
+      "businessId": "demo-rao",
+      "vendor": "North Steel Depot",
+      "date": "2026-10-02",
+      "fault": "none",
+      "total": 12606.52
+    },
+    {
+      "id": "bill_0154",
+      "businessId": "demo-rao",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-09-07",
+      "fault": "wrong_year",
+      "total": 21161.28
+    },
+    {
+      "id": "bill_0155",
+      "businessId": "demo-rao",
+      "vendor": "Oakleaf Prints",
+      "date": "2026-09-08",
+      "fault": "none",
+      "total": 33746.6
+    },
+    {
+      "id": "bill_0156",
+      "businessId": "demo-rao",
+      "vendor": "Metro Fasteners",
+      "date": "2026-09-13",
+      "fault": "mixed_tax",
+      "total": 8886.32
+    },
+    {
+      "id": "bill_0157",
+      "businessId": "demo-rao",
+      "vendor": "Stonepath Lumber",
+      "date": "2026-09-14",
+      "fault": "none",
+      "total": 17577.33
+    }
+  ]
+}

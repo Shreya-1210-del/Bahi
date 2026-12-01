@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-sharma",
+  "businessName": "Sharma Hardware (demo)",
+  "read": {
+    "vendor": "Metro Fasteners",
+    "gstin": "29MFAST8901K1ZH",
+    "invoiceNo": "D-27-1037",
+    "date": "2026-11-14",
+    "taxable": 46015.41,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 8282.77,
+    "total": 54298.18,
+    "category": "Hardware",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

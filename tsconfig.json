@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["dom","ES2022"],"jsx":"preserve","module":"esnext","moduleResolution":"bundler","strict":true,"noEmit":true,"allowImportingTsExtensions":true,"skipLibCheck":true,"incremental":true,"plugins":[{"name":"next"}],"paths":{"@/*":["./*"]}},"include":["**/*.ts","**/*.tsx"],"exclude":["node_modules"]}

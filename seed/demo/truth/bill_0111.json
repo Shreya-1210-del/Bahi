@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "Plainfield Tools",
+  "gstin": "07PTOOL0123H1ZI",
+  "invoiceNo": "D-36-1110",
+  "date": "2026-07-11",
+  "taxable": 4172.23,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 751,
+  "total": 4923.23,
+  "category": "Hardware",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "bad_gstin"
+}

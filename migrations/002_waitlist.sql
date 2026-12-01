@@ -1,0 +1,1 @@
+create table waitlist (id uuid primary key default gen_random_uuid(), name text not null, phone text not null, business_type text not null, consent_at timestamptz default now(), created_at timestamptz default now());

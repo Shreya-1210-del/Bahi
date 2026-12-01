@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Riverbend Cloth",
+  "gstin": "33RCLOT4567J1ZM",
+  "invoiceNo": "D-24-1093",
+  "date": "2026-10-25",
+  "taxable": 16601.45,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 2988.26,
+  "total": 19589.71,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

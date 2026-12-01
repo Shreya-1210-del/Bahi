@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "South Yarn House",
+    "gstin": "36SYHSE9012C1Z6",
+    "invoiceNo": "D-36-1109",
+    "date": "2026-07-02",
+    "taxable": 14412.47,
+    "cgst": 1297.12,
+    "sgst": 1297.12,
+    "igst": 0,
+    "total": 17006.71,
+    "category": "Raw material",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

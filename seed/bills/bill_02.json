@@ -1,0 +1,39 @@
+{
+ "kind": "printed",
+ "truth": {
+  "vendor": "Mehta Packaging (sample)",
+  "gstin": "24PQRST5678K1Z8",
+  "invoiceNo": "MP-220",
+  "date": "2026-11-12",
+  "taxable": 729.66,
+  "cgst": 65.67,
+  "sgst": 65.67,
+  "igst": 0,
+  "total": 861,
+  "category": "Packaging",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": "Mehta Packaging (sample)",
+  "gstin": "24PQRST5678K1Z8",
+  "invoiceNo": "MP-220",
+  "date": "2026-11-12",
+  "taxable": 729.66,
+  "cgst": 65.67,
+  "sgst": 65.67,
+  "igst": 0,
+  "total": 861,
+  "category": "Packaging",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ }
+}

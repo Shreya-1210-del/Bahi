@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Eastern Bolts",
+    "gstin": "19EBOLT3456D1ZD",
+    "invoiceNo": "D-24-1077",
+    "date": "2026-08-16",
+    "taxable": 45542.91,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 8197.72,
+    "total": 53740.63,
+    "category": "Hardware",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

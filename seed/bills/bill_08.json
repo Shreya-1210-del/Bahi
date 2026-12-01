@@ -1,0 +1,39 @@
+{
+ "kind": "printed",
+ "truth": {
+  "vendor": "Gupta Steel (sample)",
+  "gstin": "27ABCDE1234F1Z0",
+  "invoiceNo": "GS-1001",
+  "date": "2026-11-28",
+  "taxable": 10508.47,
+  "cgst": 945.76,
+  "sgst": 945.76,
+  "igst": 0,
+  "total": 12399.99,
+  "category": "Raw material",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": "Gupta Steel (sample)",
+  "gstin": "27ABCDE1234F1Z0",
+  "invoiceNo": "GS-1001",
+  "date": "2026-11-28",
+  "taxable": 10508.47,
+  "cgst": 945.76,
+  "sgst": 945.76,
+  "igst": 0,
+  "total": 12399.99,
+  "category": "Raw material",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ }
+}

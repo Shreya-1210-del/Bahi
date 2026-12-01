@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "West Paper Mills",
+    "gstin": "24WPMLL5678B1ZD",
+    "invoiceNo": "D-24-1086",
+    "date": "2026-07-04",
+    "taxable": 45705.49,
+    "cgst": 4113.49,
+    "sgst": 4113.49,
+    "igst": 0,
+    "total": 53932.47,
+    "category": "Packaging",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

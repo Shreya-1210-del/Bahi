@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "Metro Fasteners",
+  "gstin": "29MFAST8901K1ZH",
+  "invoiceNo": "D-36-1155",
+  "date": "2026-09-13",
+  "taxable": 7530.78,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 1355.54,
+  "total": 8886.32,
+  "category": "Hardware",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "mixed_tax"
+}

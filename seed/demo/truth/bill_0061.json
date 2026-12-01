@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Greenfield Bags",
+  "gstin": "36GBAGS0123N1Z2",
+  "invoiceNo": "D-24-1060",
+  "date": "2026-10-11",
+  "taxable": 29251.96,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 5265.35,
+  "total": 34517.31,
+  "category": "Packaging",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

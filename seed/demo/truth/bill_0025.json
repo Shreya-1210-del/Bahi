@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "Eastern Bolts",
+  "gstin": "19EBOLT3456D1ZD",
+  "invoiceNo": "D-27-1024",
+  "date": "2026-07-14",
+  "taxable": 36339.84,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 6541.17,
+  "total": 42881.01,
+  "category": "Hardware",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "total_mismatch"
+}

@@ -1,0 +1,39 @@
+{
+ "kind": "printed",
+ "truth": {
+  "vendor": "Sample Hardware Mart",
+  "gstin": "07LMNOP4321A1Z3",
+  "invoiceNo": "SHM-77",
+  "date": "2026-10-30",
+  "taxable": 4000,
+  "cgst": 360,
+  "sgst": 360,
+  "igst": 0,
+  "total": 4720,
+  "category": "Stock",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ },
+ "read": {
+  "vendor": "Sample Hardware Mart",
+  "gstin": "07LMNOP4321A1Z3",
+  "invoiceNo": "SHM-77",
+  "date": "2026-10-30",
+  "taxable": 4000,
+  "cgst": 360,
+  "sgst": 360,
+  "igst": 0,
+  "total": 4720,
+  "category": "Stock",
+  "confidence": {
+   "vendor": 0.97,
+   "gstin": 0.96,
+   "date": 0.97,
+   "total": 0.98
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "Oakleaf Prints",
+  "gstin": "27OPRNT2345L1ZV",
+  "invoiceNo": "D-27-1012",
+  "date": "2026-09-06",
+  "taxable": 34519.87,
+  "cgst": 3106.79,
+  "sgst": 3106.79,
+  "igst": 0,
+  "total": 40733.45,
+  "category": "Supplies",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

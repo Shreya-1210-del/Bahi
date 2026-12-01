@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-rao",
+  "vendor": "Oakleaf Prints",
+  "gstin": "27OPRNT2345L1ZV",
+  "invoiceNo": "D-36-1107",
+  "date": "2026-06-19",
+  "taxable": 28382.24,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 5108.8,
+  "total": 33491.04,
+  "category": "Supplies",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

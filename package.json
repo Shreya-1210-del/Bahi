@@ -1,0 +1,29 @@
+{
+  "name": "bahi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node scripts/seed_demo.ts",
+    "test": "node --test tests/*.test.ts",
+    "eval": "node scripts/eval.ts seed/demo/reads"
+  },
+  "dependencies": {
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "5.7.3",
+    "tailwindcss": "3.4.17",
+    "postcss": "8.5.1",
+    "autoprefixer": "10.4.20",
+    "@types/react": "19.0.8",
+    "@types/node": "22.10.7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

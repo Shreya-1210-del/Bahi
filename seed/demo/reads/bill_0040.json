@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-sharma",
+  "businessName": "Sharma Hardware (demo)",
+  "read": {
+    "vendor": "Silverwire Co",
+    "gstin": "24SWIRE6789M1Z9",
+    "invoiceNo": "D-27-1039",
+    "date": "2026-06-24",
+    "taxable": 4978.39,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 896.11,
+    "total": 5874.5,
+    "category": "Raw material",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

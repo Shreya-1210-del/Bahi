@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Greenfield Bags",
+    "gstin": "36GBAGS0123N1Z2",
+    "invoiceNo": "D-24-1070",
+    "date": "2026-11-12",
+    "taxable": 9835.9,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 1770.46,
+    "total": 11606.36,
+    "category": "Packaging",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

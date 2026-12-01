@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Eastern Bolts",
+  "gstin": "19EBOLT3456D1ZD",
+  "invoiceNo": "D-24-1058",
+  "date": "2026-08-05",
+  "taxable": 10522.85,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 1894.11,
+  "total": 12416.96,
+  "category": "Hardware",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

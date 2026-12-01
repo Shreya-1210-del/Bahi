@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-rao",
+  "businessName": "Rao Textile Agency (demo)",
+  "read": {
+    "vendor": "Riverbend Cloth",
+    "gstin": "33RCLOT4567J1ZM",
+    "invoiceNo": "D-36-1151",
+    "date": "2024-06-15",
+    "taxable": 20741.59,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 3733.49,
+    "total": 24475.08,
+    "category": "Raw material",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.75,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "wrong_year"
+}

@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-mehta",
+  "vendor": "Plainfield Tools",
+  "gstin": "07PTOOL0123H1ZI",
+  "invoiceNo": "D-24-1081",
+  "date": "2026-09-11",
+  "taxable": 27472.28,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 4945.01,
+  "total": 32417.29,
+  "category": "Hardware",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

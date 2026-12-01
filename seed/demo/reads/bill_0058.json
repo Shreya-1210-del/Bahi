@@ -1,0 +1,24 @@
+{
+  "businessId": "demo-mehta",
+  "businessName": "Mehta Packaging Co (demo)",
+  "read": {
+    "vendor": "Plainfield Tools",
+    "gstin": "07PTOOL0123H1ZI",
+    "invoiceNo": "D-24-1057",
+    "date": "2026-09-23",
+    "taxable": 27157.77,
+    "cgst": 0,
+    "sgst": 0,
+    "igst": 4888.4,
+    "total": 32046.17,
+    "category": "Hardware",
+    "confidence": {
+      "vendor": 0.96,
+      "gstin": 0.95,
+      "date": 0.97,
+      "total": 0.98
+    },
+    "direction": "money_out"
+  },
+  "truthFault": "none"
+}

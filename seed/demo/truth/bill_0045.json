@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "West Paper Mills",
+  "gstin": "24WPMLL5678B1ZD",
+  "invoiceNo": "D-27-1044",
+  "date": "2026-11-23",
+  "taxable": 22480.77,
+  "cgst": 0,
+  "sgst": 0,
+  "igst": 4046.54,
+  "total": 26527.31,
+  "category": "Packaging",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}

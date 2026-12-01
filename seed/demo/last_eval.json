@@ -1,0 +1,51 @@
+{
+  "runAt": "2026-12-01T21:03:58.092Z",
+  "folder": "seed/demo/reads",
+  "kind": "synthetic",
+  "label": "Synthetic / fixture run — not real-world accuracy",
+  "reader": "fixture-replay (not a real model)",
+  "bills": 157,
+  "readErrors": 0,
+  "fieldAccuracy": {
+    "vendor": {
+      "correct": 149,
+      "n": 157,
+      "pct": "94.9%"
+    },
+    "gstin": {
+      "correct": 155,
+      "n": 157,
+      "pct": "98.7%"
+    },
+    "invoiceNo": {
+      "correct": 157,
+      "n": 157,
+      "pct": "100.0%"
+    },
+    "date": {
+      "correct": 153,
+      "n": 157,
+      "pct": "97.5%"
+    },
+    "total": {
+      "correct": 154,
+      "n": 157,
+      "pct": "98.1%"
+    }
+  },
+  "postedWithoutTap": {
+    "n": 134,
+    "pct": "85.4%"
+  },
+  "needsOk": {
+    "n": 23,
+    "pct": "14.6%"
+  },
+  "failed": {
+    "n": 0,
+    "pct": "0.0%"
+  },
+  "wrongTotalPosted": 0,
+  "secondsPerBill": 0.00003314728025477659,
+  "note": "Real-bill column stays empty until permissioned bills are uploaded and BAHI_VISION_* is set."
+}

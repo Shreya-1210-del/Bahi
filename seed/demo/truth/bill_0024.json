@@ -1,0 +1,21 @@
+{
+  "businessId": "demo-sharma",
+  "vendor": "North Steel Depot",
+  "gstin": "27NSTLD1234A1Z1",
+  "invoiceNo": "D-27-1023",
+  "date": "2026-08-09",
+  "taxable": 33229.66,
+  "cgst": 2990.67,
+  "sgst": 2990.67,
+  "igst": 0,
+  "total": 39211,
+  "category": "Raw material",
+  "confidence": {
+    "vendor": 0.96,
+    "gstin": 0.95,
+    "date": 0.97,
+    "total": 0.98
+  },
+  "direction": "money_out",
+  "fault": "none"
+}
